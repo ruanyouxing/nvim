@@ -95,7 +95,15 @@ return {
             keys = '<leader>S',
           }
         end,
-        desc = 'Sessions'
+        desc = 'Sessions',
+      },
+      {
+        '<M-o>',
+        function()
+          require 'modules.keymaps.opencode'
+          require('which-key').show { keys = '<M-o>' }
+        end,
+        desc = 'OpenCode'
       },
     },
   },

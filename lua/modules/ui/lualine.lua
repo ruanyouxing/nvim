@@ -194,6 +194,7 @@ return {
             },
           },
           lualine_x = {
+            { require('opencode').statusline, color = { fg = colors.red, gui = 'bold' } },
             { 'filesize', icon = '󰉉', color = { fg = colors.blue, gui = 'bold' } },
             { wpm_graph, color = { fg = colors.teal, gui = 'bold' } },
           },

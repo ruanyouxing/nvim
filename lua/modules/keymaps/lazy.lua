@@ -29,7 +29,7 @@ require('which-key').add {
   },
   {
     '<M-l>u',
-    desc = 'Update',
+    desc = 'update',
     function()
       require('lazy').update()
     end,

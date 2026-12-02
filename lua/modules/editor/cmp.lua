@@ -39,6 +39,7 @@ return {
         default = { 'lsp', 'path', 'snippets', 'buffer', 'latex', 'calc', 'lazydev' },
         per_filetype = {
           markdown = { inherit_defaults = true, 'render-markdown', 'emoji' },
+          opencode_ask = { 'lsp', 'buffer' },
         },
         providers = {
           buffer = {
@@ -53,6 +54,7 @@ return {
           },
           lsp = {
             name = 'LSP',
+            fallbacks = {},
           },
           snippets = {
             name = 'Snippets',
